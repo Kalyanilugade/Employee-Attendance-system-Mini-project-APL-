@@ -1,0 +1,126 @@
+.footer {
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  color: #ffffff;
+  padding: 1.2rem 0 1rem;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 60px;
+  position: relative;
+}
+
+
+
+.footer-content {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem; /* reduced gap */
+  align-items: start;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem; /* reduced gap */
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1.2rem; /* smaller font */
+  letter-spacing: 0.5px;
+  transition: transform 0.3s ease;
+}
+
+.footer-logo:hover {
+  transform: scale(1.05);
+}
+
+.footer-logo-icon {
+  font-size: 1.4rem;
+  margin-right: 6px;
+}
+
+.footer-description {
+  color: #d0d0d0;
+  line-height: 1.4;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem; /* reduced */
+}
+
+.footer-links a {
+  color: #d0d0d0;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+}
+
+.footer h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.3rem;
+  position: relative;
+}
+
+.footer h4::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 2px;
+  background-color: #ffcc70;
+  margin: 0.3rem auto;
+  border-radius: 2px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  font-size: 1.1rem; /* smaller icons */
+}
+
+.social-icons a {
+  color: #d0d0d0;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fff;
+  transform: scale(1.15);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+}

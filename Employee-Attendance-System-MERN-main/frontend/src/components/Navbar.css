@@ -1,0 +1,135 @@
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+header {
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 1.2rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.menus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+  margin-right: 8px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+nav ul li {
+  margin: 0 1rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.6rem 1.4rem;
+  border-radius: 30px;
+  transition: all 0.3s ease-in-out;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+  background: #fff;
+  color: #1e3c72;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.nav-icn {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+.logout-btn {
+  background: #ff5757;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease-in-out;
+}
+
+.logout-btn:hover {
+  background: #ff2e2e;
+  transform: scale(1.08);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+.btn {
+  color: #fff;
+  font-size: 1.6rem;
+  cursor: pointer;
+  display: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .btn {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    position: fixed;
+    width: 280px;
+    height: 100vh;
+    top: 0;
+    right: -100%;
+    background: linear-gradient(180deg, #1e3c72, #2a5298);
+    padding: 4rem 1rem;
+    transition: all 0.5s ease;
+    text-align: center;
+  }
+
+  nav ul.display {
+    right: 0;
+  }
+
+  nav ul li {
+    margin: 1rem 0;
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 1.5rem;
+  }
+}
